@@ -4,18 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yuki Maruyama | Keio University</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400&amp;family=Raleway:wght@400&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
   <header><div class="bar">
-    <a class="name" href="#">Yuki MARUYAMA</a>
-    <nav><a href="#">Top</a><a href="#education">Education</a><a href="#publications">Publications</a></nav>
+    <a class="name" href="#top">Yuki Maruyama</a>
+    <nav>
+      <a href="#top">Top</a>
+      <a href="#publications">Publications</a>
+      <a href="#posters">Posters</a>
+      <a href="#talks">Talks</a>
+      <a href="#education">Education</a>
+      <a href="#work">Work</a>
+      <a href="#grants">Grants</a>
+    </nav>
     <details>
       <summary aria-label="Menu">☰</summary>
-      <a href="#education">Education</a>
+      <a href="#top">Top</a>
       <a href="#publications">Publications</a>
+      <a href="#posters">Posters</a>
+      <a href="#talks">Talks</a>
+      <a href="#education">Education</a>
+      <a href="#work">Work</a>
+      <a href="#grants">Grants</a>
     </details>
   </div></header>
 
@@ -23,15 +37,69 @@
     <div class="profile">
       <div class="initials" aria-hidden="true">YM</div>
       <div>
-        <h1>Yuki Maruyama</h1>
+        <h1>Yuki Maruyama / <span lang="ja">丸山 裕貴</span></h1>
         <p class="role">Ph.D. student</p>
         <p>Keio University, Japan</p>
         <p class="email">Email: <a href="mailto:y.maruyama@sslab.ics.keio.ac.jp">y.maruyama[at]sslab.ics.keio.ac.jp</a></p>
         <a class="github" href="https://github.com/ykmaruyama">GitHub ↗</a>
       </div>
     </div>
-    <p>I am a Ph.D. student at <strong>Keio University</strong>. My research interests include operating systems and cloud infrastructure.</p>
-    <p>I work on low-overhead monitoring of cloud services and reducing cold-start latency in serverless computing.</p>
+    <p>I am a Ph.D. student in <strong><a href="https://www.sslab.ics.keio.ac.jp/">sslab</a></strong> at Keio University, under the supervision of <strong><a href="https://www.sslab.ics.keio.ac.jp/members/kono-kenji">Prof. Kenji Kono</a></strong>.</p>
+    <p>My research interests include operating systems and cloud infrastructure.</p>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <article>
+        <div class="venue">NSDI ’27</div>
+        <div>
+          <h3>X-Monitor: Cloud-Native Agent for Sub-second Timescale Monitoring</h3>
+          <p><span class="author">Yuki Maruyama</span>, Yuki Tsujimoto, Kenji Kono</p>
+          <p class="details">24th USENIX Symposium on Networked Systems Design and Implementation, 2027 (to appear)</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="posters">
+      <h2>Posters</h2>
+      <article>
+        <div>
+          <h3>Low Latency Kernel Monitoring with XDP in Large Distributed Environment</h3>
+          <p><span class="author">Yuki Maruyama</span>, Tomohiro Kano, Kenta Ishiguro, Kenji Kono</p>
+          <p>ACM SIGOPS Asia-Pacific Workshop on Systems (APSys), Sep. 2024</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="talks">
+      <h2>Talks</h2>
+      <article lang="ja">
+        <div>
+          <h3>eBPF ヘルパ関数のメモリ引数仕様と実装の整合性検査</h3>
+          <p>粟根 颯偲, 鈴木 幹理, <span class="author">丸山 裕貴</span>, 仲嶋 裕希, 河野 健二</p>
+          <p>情報処理学会システムソフトウェアとオペレーティングシステム研究会, Sep. 2026</p>
+        </div>
+      </article>
+      <article lang="ja">
+        <div>
+          <h3>eBPF JIT 環境下におけるヘルパ関数実行の最適化の試み</h3>
+          <p>鈴木 幹理, <span class="author">丸山 裕貴</span>, 河野 健二</p>
+          <p>情報処理学会システムソフトウェアとオペレーティングシステム研究会, Aug. 2026</p>
+        </div>
+      </article>
+      <article lang="ja">
+        <div>
+          <h3>クラウドネイティブサービスのための XDP を用いた軽量モニタリングの実現</h3>
+          <p><span class="author">丸山 裕貴</span>, 河野 健二</p>
+          <p>情報処理学会システムソフトウェアとオペレーティングシステム研究会 (SWoPP), Aug. 2025</p>
+          <p><a class="award" href="https://info.ipsj.or.jp/award/os-award2.html">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2a5 5 0 0 0 5 5m11-7h4v2a5 5 0 0 1-5 5M12 15v6m-4 0h8"/>
+            </svg>
+            優秀若手発表賞 ↗
+          </a></p>
+        </div>
+      </article>
+    </section>
 
     <section id="education">
       <h2>Education</h2>
@@ -41,29 +109,49 @@
         <li><span><strong>Bachelor’s Degree</strong>, Keio University, Kanagawa, Japan</span> <span>Apr. 2020 – Mar. 2024</span></li>
       </ul>
     </section>
-    <section id="publications">
-      <h2>Publications</h2>
-      <article>
-        <div class="venue">NSDI ’27</div>
-        <div>
-          <h3>X-Monitor: Cloud-Native Agent for Sub-second Timescale Monitoring</h3>
-          <p><strong>Yuki Maruyama</strong>, Yuki Tsujimoto, Kenji Kono</p>
-          <p class="details">24th USENIX Symposium on Networked Systems Design and Implementation, 2027 (to appear)</p>
-        </div>
-      </article>
+
+    <section id="work">
+      <h2>Work Experience</h2>
+      <h3>Research Experience</h3>
+      <ul>
+        <li><span><strong>Research Assistant</strong>, CloudEdge Fusion Project (funded by NEDO), Keio University</span> <span>Apr. 2026 – Present</span></li>
+      </ul>
+
+      <h3>Internship</h3>
+      <ul>
+        <li><span><strong>Engineering Intern</strong>, Sony Corporation</span> <span>Aug. 2024 – Sep. 2024</span></li>
+      </ul>
+
+      <h3>Teaching</h3>
+      <ul>
+        <li><span><strong>Tutor</strong>, Fundamentals of Informatics, Keio University</span> <span>Spring 2026</span></li>
+        <li><span><strong>TA</strong>, Programming II (Java), Keio University</span> <span>Spring 2025</span></li>
+        <li><span><strong>TA</strong>, Fundamentals of Informatics, Keio University</span> <span>Spring 2024</span></li>
+      </ul>
     </section>
 
-    <!-- Remove hidden and replace the example comment with your first entry. -->
-    <section id="posters" hidden>
-      <h2>Posters</h2>
-      <!-- <h3>Poster title</h3><p>Event, year</p> -->
+    <section id="grants">
+      <h2>Grants &amp; Fellowships</h2>
+      <ul>
+        <li>
+          <span><strong>JST SPRING / Keio-SPRING</strong> (2026 – present): ¥2,200,000/year + ¥300,000 research fund</span>
+        </li>
+        <li>
+          <span><strong>Keio University "Susume" Scholarship</strong> (Jun 2026): ¥300,000</span>
+        </li>
+      </ul>
     </section>
-    <section id="talks" hidden>
-      <h2>Talks</h2>
-      <!-- <h3>Talk title</h3><p>Event, year</p> -->
+
+    <section id="awards" hidden>
+      <h2>Awards</h2>
+      <!--
+      <ul>
+        <li><span><strong>Award</strong>, Organization</span> <span>Month Year</span></li>
+      </ul>
+      -->
     </section>
 
   </main>
-  <footer>© 2026 Yuki Maruyama</footer>
+  <footer>© 2027 Yuki Maruyama</footer>
 </body>
 </html>

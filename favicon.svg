@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <g fill="none" stroke="#8aadf4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path id="branch" d="M16 2v28M11.5 5.5 16 10l4.5-4.5M11.5 26.5 16 22l4.5 4.5"/>
+    <use href="#branch" transform="rotate(60 16 16)"/>
+    <use href="#branch" transform="rotate(120 16 16)"/>
+  </g>
+</svg>
